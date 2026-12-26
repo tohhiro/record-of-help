@@ -34,7 +34,7 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",
-    "@storybook/addon-essentials": "^8.6.19",
+    "@storybook/addon-essentials": "^8.6.20",
     "@storybook/addon-interactions": "^8.6.19",
     "@storybook/addon-links": "^8.6.19",
     "@storybook/addon-themes": "^8.6.19",
